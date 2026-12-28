@@ -1,43 +1,35 @@
 {
- "key": "8f51db18",
+ "key": "1084085",
  "stars": 6,
- "contributions": 376,
+ "contributions": 379,
  "repos": 14,
  "followers": 0,
  "languages": [
   [
-   "Python",
-   11349149
-  ],
-  [
    "JavaScript",
-   1516148
+   597293
   ],
   [
-   "HTML",
-   602095
+   "Python",
+   524360
   ],
   [
    "CSS",
-   380227
+   195324
+  ],
+  [
+   "HTML",
+   120673
   ],
   [
    "Rust",
    79517
-  ],
-  [
-   "TypeScript",
-   36682
-  ],
-  [
-   "Standard ML",
-   8877
   ]
  ],
  "days": [
   [
    {
-    "c": 3,
+    "c": 2,
     "day": 13,
     "today": false
    },
@@ -104,19 +96,19 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 13,
     "day": 26,
     "today": false
    }
   ],
   [
    {
-    "c": 5,
+    "c": 4,
     "day": 27,
     "today": false
    },
    {
-    "c": 16,
+    "c": 19,
     "day": 28,
     "today": true
    },
