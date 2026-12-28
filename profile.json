@@ -22,14 +22,10 @@
   "hero": {
     "greeting": "hi, i'm",
     "name": "shpateil",
-    "subtitle": "i build small tools and run my own infra",
+    "subtitle": "",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
-      {
-        "icon": "location_on",
-        "label": "Kemerovo"
-      },
       {
         "icon": "cloud",
         "label": "self-hosted"
@@ -162,7 +158,7 @@
       },
       {
         "icon": "brand:gmail",
-        "url": "mailto:shpateil@shpateil.fun"
+        "url": "mailto:1@shpateil.fun"
       }
     ],
     "variant": "chip",
