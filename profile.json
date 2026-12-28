@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "login": "shpateil",
+  "seed": "#ff5fd9",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "buttons"
+  ],
+  "hidden": [
+    "wave"
+  ],
+  "hero": {
+    "greeting": "hi, i'm",
+    "name": "shpateil",
+    "subtitle": "i build small tools and run my own infra",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Kemerovo"
+      },
+      {
+        "icon": "cloud",
+        "label": "self-hosted"
+      }
+    ]
+  },
+  "about": {
+    "title": "about",
+    "items": [
+      {
+        "icon": "terminal",
+        "label": "linux, python, a bit of rust"
+      },
+      {
+        "icon": "cloud",
+        "label": "everything i make runs on my own servers"
+      },
+      {
+        "icon": "bolt",
+        "label": "tools i actually use every day"
+      }
+    ]
+  },
+  "stack": {
+    "title": "stack",
+    "groups": [
+      {
+        "title": "daily",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "python"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "javascript"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "rust"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "linux"
+          }
+        ]
+      },
+      {
+        "title": "infra",
+        "items": [
+          {
+            "icon": "brand:nginx",
+            "label": "nginx"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "docker"
+          },
+          {
+            "icon": "brand:cloudflare",
+            "label": "cloudflare"
+          },
+          {
+            "icon": "brand:git",
+            "label": "git"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "deadswitch",
+      "cursor-trail",
+      "ledweb",
+      "art-canvas",
+      "mako-rgb",
+      "tg-profile-rotator"
+    ],
+    "overrides": {
+      "deadswitch": {
+        "text": "dead man's switch: arm a timer, check in before the deadline or alerts fire to webhook, telegram and ntfy"
+      },
+      "cursor-trail": {
+        "text": "rainbow cursor trail overlay for hyprland, wayland layer-shell, rust + tiny-skia"
+      },
+      "ledweb": {
+        "text": "ble led strip control panel: effects, scenes, schedules"
+      },
+      "art-canvas": {
+        "text": "shared drawing canvas with live strokes and history"
+      },
+      "mako-rgb": {
+        "text": "rgb control for dexp mako on linux"
+      },
+      "tg-profile-rotator": {
+        "text": "rotates telegram bio through a phrase list"
+      }
+    },
+    "empty": "",
+    "fork": "fork"
+  },
+  "stats": {
+    "title": "github activity",
+    "stars": "stars earned",
+    "contributions": "contributions this year",
+    "repos": "public repos",
+    "followers": "followers",
+    "calendar": "last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "languages",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "streak",
+    "current": "current streak",
+    "longest": "longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/shpateil"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/shpateil"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:shpateil@shpateil.fun"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "card": true,
+    "items": [
+      {
+        "icon": "public",
+        "label": "shpateil.fun",
+        "url": "https://shpateil.fun",
+        "style": "filled"
+      }
+    ]
+  }
+}

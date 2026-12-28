@@ -1,0 +1,418 @@
+{
+ "key": "8f51db18",
+ "stars": 6,
+ "contributions": 376,
+ "repos": 14,
+ "followers": 0,
+ "languages": [
+  [
+   "Python",
+   11349149
+  ],
+  [
+   "JavaScript",
+   1516148
+  ],
+  [
+   "HTML",
+   602095
+  ],
+  [
+   "CSS",
+   380227
+  ],
+  [
+   "Rust",
+   79517
+  ],
+  [
+   "TypeScript",
+   36682
+  ],
+  [
+   "Standard ML",
+   8877
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 3,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 4,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 5,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 28,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 11,
+  "longest": 11
+ },
+ "pins": [
+  {
+   "name": "mako-rgb",
+   "url": "https://github.com/shpateil/mako-rgb",
+   "text": "rgb control for dexp mako on linux",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "hidraw",
+    "keyboard",
+    "linux",
+    "python",
+    "rgb"
+   ]
+  },
+  {
+   "name": "file-drop",
+   "url": "https://github.com/shpateil/file-drop",
+   "text": "self-hosted files and notes with permanent sharing links",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "file-sharing",
+    "flask",
+    "python",
+    "self-hosted"
+   ]
+  },
+  {
+   "name": "shpateil-site",
+   "url": "https://github.com/shpateil/shpateil-site",
+   "text": "personal website with a typing game and a small express backend",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "express",
+    "javascript",
+    "personal-website",
+    "website"
+   ]
+  },
+  {
+   "name": "tg-profile-rotator",
+   "url": "https://github.com/shpateil/tg-profile-rotator",
+   "text": "меняет био telegram по списку фраз по кругу, переживает flood wait и держит статус онлайн",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "automation",
+    "python",
+    "self-hosted",
+    "telegram"
+   ]
+  },
+  {
+   "name": "ai-webagent",
+   "url": "https://github.com/shpateil/ai-webagent",
+   "text": "self-hosted web chat with union alpha streaming and file tools",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "ai-chat",
+    "fastapi",
+    "openrouter",
+    "python",
+    "self-hosted"
+   ]
+  },
+  {
+   "name": "ledweb",
+   "url": "https://github.com/shpateil/ledweb",
+   "text": "локальная панель управления BLE-лентой elk-bledom: постоянное соединение, софтверные эффекты, сцены, расписание",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "ble",
+    "bluetooth",
+    "led",
+    "linux",
+    "python",
+    "self-hosted",
+    "websocket"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "ledweb",
+   "url": "https://github.com/shpateil/ledweb",
+   "text": "локальная панель управления BLE-лентой elk-bledom: постоянное соединение, софтверные эффекты, сцены, расписание",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "ble",
+    "bluetooth",
+    "led",
+    "linux",
+    "python",
+    "self-hosted",
+    "websocket"
+   ]
+  },
+  {
+   "name": "tg-profile-rotator",
+   "url": "https://github.com/shpateil/tg-profile-rotator",
+   "text": "меняет био telegram по списку фраз по кругу, переживает flood wait и держит статус онлайн",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "automation",
+    "python",
+    "self-hosted",
+    "telegram"
+   ]
+  },
+  {
+   "name": "ai-webagent",
+   "url": "https://github.com/shpateil/ai-webagent",
+   "text": "self-hosted web chat with union alpha streaming and file tools",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "ai-chat",
+    "fastapi",
+    "openrouter",
+    "python",
+    "self-hosted"
+   ]
+  },
+  {
+   "name": "file-drop",
+   "url": "https://github.com/shpateil/file-drop",
+   "text": "self-hosted files and notes with permanent sharing links",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "file-sharing",
+    "flask",
+    "python",
+    "self-hosted"
+   ]
+  },
+  {
+   "name": "shpateil-site",
+   "url": "https://github.com/shpateil/shpateil-site",
+   "text": "personal website with a typing game and a small express backend",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "express",
+    "javascript",
+    "personal-website",
+    "website"
+   ]
+  },
+  {
+   "name": "mako-rgb",
+   "url": "https://github.com/shpateil/mako-rgb",
+   "text": "rgb control for dexp mako on linux",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "hidraw",
+    "keyboard",
+    "linux",
+    "python",
+    "rgb"
+   ]
+  },
+  {
+   "name": "deadswitch",
+   "url": "https://github.com/shpateil/deadswitch",
+   "text": "dead man's switch: arm a timer, check in before the deadline or alerts fire to webhook, telegram and ntfy",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "alerts",
+    "dead-mans-switch",
+    "flask",
+    "monitoring",
+    "selfhosted",
+    "telegram",
+    "webhook"
+   ]
+  },
+  {
+   "name": "raspisanie-pages",
+   "url": "https://github.com/shpateil/raspisanie-pages",
+   "text": "read-only snapshot of the school timetable for github pages",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "tg-tracker",
+   "url": "https://github.com/shpateil/tg-tracker",
+   "text": "telegram online tracker: telethon daemon + flask panel",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "cursor-trail",
+   "url": "https://github.com/shpateil/cursor-trail",
+   "text": "rainbow cursor trail overlay for hyprland, wayland layer-shell, rust + tiny-skia",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "cursor",
+    "desktop",
+    "hyprland",
+    "linux",
+    "overlay",
+    "rust",
+    "wayland"
+   ]
+  },
+  {
+   "name": "stop",
+   "url": "https://github.com/shpateil/stop",
+   "text": "полноэкранный монитор своей машины в терминале",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "cli",
+    "linux",
+    "monitoring",
+    "python",
+    "system-monitor",
+    "terminal"
+   ]
+  },
+  {
+   "name": "silentgram",
+   "url": "https://github.com/shpateil/silentgram",
+   "text": "Desktop Telegram client with good customization and Ghost mode.",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "art-canvas",
+   "url": "https://github.com/shpateil/art-canvas",
+   "text": "общий холст для рисования с регистрацией, живой обмен штрихами и историей кто что рисовал",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "canvas",
+    "drawing",
+    "flask",
+    "realtime",
+    "self-hosted",
+    "websocket"
+   ]
+  },
+  {
+   "name": "shpateil",
+   "url": "https://github.com/shpateil/shpateil",
+   "text": "профиль",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
